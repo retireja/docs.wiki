@@ -18,7 +18,7 @@ Plataforma onde estabelecimentos da vila universitária da UCSal realizam cadast
 
 ## 2. Índice de Documentos
 
-> 📖 **Comece por aqui:** [Visão geral do projeto](APRESENTACAO-TCC) — o que já foi construído, explicado sem exigir leitura de código. Documento de alinhamento do grupo e do orientador.
+> 📖 **Comece por aqui:** [Visão geral do projeto](Projeto-TCC) — o que já foi construído, explicado sem exigir leitura de código. Documento de alinhamento do grupo e do orientador.
 
 | REF | Documento | Ator | Situação |
 | :--- | :--- | :--- | :--- |

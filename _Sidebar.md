@@ -1,7 +1,8 @@
-### RetireJá — PDS
+### RetireJá
 
-**[Home](Home)**
-**[Visão geral do projeto](APRESENTACAO-TCC)**
+**Início**
+* [Home](Home)
+* [Visão geral do projeto](Projeto-TCC)
 
 **App do Aluno**
 * [REF 001 — Autenticação e Acesso](PDS-001-Autenticacao-e-Acesso)
